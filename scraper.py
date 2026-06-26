@@ -127,6 +127,9 @@ def scrape_series(
         s.index = pd.to_datetime(s.index).normalize()
         s = s.sort_index()
         s = s[~s.index.duplicated(keep="last")]
+        # Réindexe quotidien + ffill dès la récupération
+        full_idx = pd.date_range(s.index.min(), s.index.max(), freq="D")
+        s = s.reindex(full_idx).ffill()
         s.name = indicator
 
         # Mise en cache

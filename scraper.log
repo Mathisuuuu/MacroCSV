@@ -3076,3 +3076,57 @@ Series metadata:
 2026-06-26 03:15:37,086  INFO       OK   120 pts
 2026-06-26 03:15:41,109  INFO     [CNY] CSV écrit → CNY.csv  (15 col × 2188 lignes)
 2026-06-26 03:15:43,539  INFO     ══ Terminé — OK: 135  ERR: 6 ══
+2026-06-26 16:52:13,321  INFO     CFTC   2015  https://www.cftc.gov/files/dea/history/fut_fin_xls_2015.zip
+2026-06-26 16:52:14,643  WARNING    ERR  2015 : list index out of range
+2026-06-26 16:52:14,644  INFO     CFTC   2016  https://www.cftc.gov/files/dea/history/fut_fin_xls_2016.zip
+2026-06-26 16:52:15,172  WARNING    ERR  2016 : list index out of range
+2026-06-26 16:52:15,173  INFO     CFTC   2017  https://www.cftc.gov/files/dea/history/fut_fin_xls_2017.zip
+2026-06-26 16:52:16,450  WARNING    ERR  2017 : list index out of range
+2026-06-26 16:52:16,452  INFO     CFTC   2018  https://www.cftc.gov/files/dea/history/fut_fin_xls_2018.zip
+2026-06-26 16:52:17,705  WARNING    ERR  2018 : list index out of range
+2026-06-26 16:52:17,706  INFO     CFTC   2019  https://www.cftc.gov/files/dea/history/fut_fin_xls_2019.zip
+2026-06-26 16:52:19,108  WARNING    ERR  2019 : list index out of range
+2026-06-26 16:52:19,109  INFO     CFTC   2020  https://www.cftc.gov/files/dea/history/fut_fin_xls_2020.zip
+2026-06-26 16:52:20,358  WARNING    ERR  2020 : list index out of range
+2026-06-26 16:52:20,359  INFO     CFTC   2021  https://www.cftc.gov/files/dea/history/fut_fin_xls_2021.zip
+2026-06-26 16:52:21,580  WARNING    ERR  2021 : list index out of range
+2026-06-26 16:52:21,582  INFO     CFTC   2022  https://www.cftc.gov/files/dea/history/fut_fin_xls_2022.zip
+2026-06-26 16:52:22,901  WARNING    ERR  2022 : list index out of range
+2026-06-26 16:52:22,903  INFO     CFTC   2023  https://www.cftc.gov/files/dea/history/fut_fin_xls_2023.zip
+2026-06-26 16:52:24,301  WARNING    ERR  2023 : list index out of range
+2026-06-26 16:52:24,302  INFO     CFTC   2024  https://www.cftc.gov/files/dea/history/fut_fin_xls_2024.zip
+2026-06-26 16:52:24,971  WARNING    ERR  2024 : list index out of range
+2026-06-26 16:52:24,974  INFO     CFTC   2025  https://www.cftc.gov/files/dea/history/fut_fin_xls_2025.zip
+2026-06-26 16:52:25,798  WARNING    ERR  2025 : list index out of range
+2026-06-26 16:52:25,800  ERROR    Aucune donnée CFTC téléchargée.
+2026-06-26 16:53:02,019  INFO     CFTC   2015  https://www.cftc.gov/files/dea/history/fut_fin_xls_2015.zip
+2026-06-26 16:53:02,866  INFO       OK   1848 lignes
+2026-06-26 16:53:45,801  INFO     CFTC   2015  https://www.cftc.gov/files/dea/history/fut_fin_xls_2015.zip
+2026-06-26 16:53:46,538  INFO       OK   1848 lignes
+2026-06-26 16:53:46,544  INFO     CFTC   2016  https://www.cftc.gov/files/dea/history/fut_fin_xls_2016.zip
+2026-06-26 16:53:47,330  INFO       OK   1914 lignes
+2026-06-26 16:53:47,333  INFO     CFTC   2017  https://www.cftc.gov/files/dea/history/fut_fin_xls_2017.zip
+2026-06-26 16:53:48,063  INFO       OK   2110 lignes
+2026-06-26 16:53:48,067  INFO     CFTC   2018  https://www.cftc.gov/files/dea/history/fut_fin_xls_2018.zip
+2026-06-26 16:53:48,909  INFO       OK   2538 lignes
+2026-06-26 16:53:48,912  INFO     CFTC   2019  https://www.cftc.gov/files/dea/history/fut_fin_xls_2019.zip
+2026-06-26 16:53:49,755  INFO       OK   2518 lignes
+2026-06-26 16:53:49,759  INFO     CFTC   2020  https://www.cftc.gov/files/dea/history/fut_fin_xls_2020.zip
+2026-06-26 16:53:50,622  INFO       OK   2345 lignes
+2026-06-26 16:53:50,625  INFO     CFTC   2021  https://www.cftc.gov/files/dea/history/fut_fin_xls_2021.zip
+2026-06-26 16:53:51,504  INFO       OK   2603 lignes
+2026-06-26 16:53:51,507  INFO     CFTC   2022  https://www.cftc.gov/files/dea/history/fut_fin_xls_2022.zip
+2026-06-26 16:53:52,381  INFO       OK   2719 lignes
+2026-06-26 16:53:52,384  INFO     CFTC   2023  https://www.cftc.gov/files/dea/history/fut_fin_xls_2023.zip
+2026-06-26 16:53:53,280  INFO       OK   2809 lignes
+2026-06-26 16:53:53,282  INFO     CFTC   2024  https://www.cftc.gov/files/dea/history/fut_fin_xls_2024.zip
+2026-06-26 16:53:54,202  INFO       OK   3163 lignes
+2026-06-26 16:53:54,204  INFO     CFTC   2025  https://www.cftc.gov/files/dea/history/fut_fin_xls_2025.zip
+2026-06-26 16:53:55,208  INFO       OK   3686 lignes
+2026-06-26 16:53:55,223  INFO     Total lignes CFTC brutes : 28253
+2026-06-26 16:53:55,337  INFO     [EUR] cot_net + cot_zscore ajoutés (3707 pts)
+2026-06-26 16:53:55,417  INFO     [GBP] cot_net + cot_zscore ajoutés (1610 pts)
+2026-06-26 16:53:55,492  INFO     [JPY] cot_net + cot_zscore ajoutés (3715 pts)
+2026-06-26 16:53:55,571  INFO     [AUD] cot_net + cot_zscore ajoutés (4046 pts)
+2026-06-26 16:53:55,651  INFO     [CAD] cot_net + cot_zscore ajoutés (3735 pts)
+2026-06-26 16:53:55,722  INFO     [CHF] cot_net + cot_zscore ajoutés (3719 pts)

@@ -238,19 +238,87 @@ _RAW: list[tuple[str, str, str]] = [
 
     # ── Indicateurs US / Globaux ──────────────────────────────────────────────
 
-    # VIX — Vérifié : /united-states/vix existe (rendu JS, tedata OK)
+    # VIX
     ("USD", "vix",                "vix"),
 
-    # Breakeven 10 ans — CORRECTION: breakeven-inflation-rate → 10-year-breakeven-inflation-rate
+    # Breakeven 10 ans
     ("USD", "breakeven_10y",      "10-year-breakeven-inflation-rate"),
 
-    # Fed Funds Effectif — CORRECTION: federal-funds-rate → effective-federal-funds-rate
-    # Vérifié : EFFR = 3.63% ✅ (différent du policy_rate 3.75% affiché = target)
+    # Breakeven 5y5y forward
+    ("USD", "breakeven_5y5y",     "5-year-5-year-forward-inflation-expectation-rate"),
+
+    # Spread IG (Investment Grade corporate bond spread)
+    ("USD", "ig_spread_oas",      "corporate-bond-spread"),
+
+    # Fed Funds Effectif
     ("USD", "fed_funds_eff",      "effective-federal-funds-rate"),
 
-    # Or — CORRECTION: united-states/gold (vide) → commodity/gold ✅ ($4018/oz)
-    # Slug spécial : URL = BASE/commodity/gold (pas de country prefix)
+    # Or
     ("USD", "gold_usd",           "__COMMODITY__/gold"),
+
+    # ── Marché du travail ─────────────────────────────────────────────────────
+    # wage-growth vérifié : USD=3.82% ✅
+    ("USD", "wage_growth",        "wage-growth"),
+    ("EUR", "wage_growth",        "wage-growth"),
+    ("GBP", "wage_growth",        "wage-growth"),
+    ("JPY", "wage_growth",        "wage-growth"),
+    ("AUD", "wage_growth",        "wage-growth"),
+    ("CAD", "wage_growth",        "wage-growth"),
+    ("CHF", "wage_growth",        "wage-growth"),
+    ("CNY", "wage_growth",        "wage-growth"),
+
+    # initial-jobless-claims — USD uniquement (hebdomadaire, ~220K) ✅
+    ("USD", "jobless_claims",     "initial-jobless-claims"),
+
+    # ── Balance des paiements ─────────────────────────────────────────────────
+    # current-account vérifié : USD=-226.83B, current-account-to-gdp=-3.60% ✅
+    ("USD", "current_account",    "current-account"),
+    ("EUR", "current_account",    "current-account"),
+    ("GBP", "current_account",    "current-account"),
+    ("JPY", "current_account",    "current-account"),
+    ("AUD", "current_account",    "current-account"),
+    ("CAD", "current_account",    "current-account"),
+    ("CHF", "current_account",    "current-account"),
+    ("CNY", "current_account",    "current-account"),
+
+    ("USD", "current_account_gdp", "current-account-to-gdp"),
+    ("EUR", "current_account_gdp", "current-account-to-gdp"),
+    ("GBP", "current_account_gdp", "current-account-to-gdp"),
+    ("JPY", "current_account_gdp", "current-account-to-gdp"),
+    ("AUD", "current_account_gdp", "current-account-to-gdp"),
+    ("CAD", "current_account_gdp", "current-account-to-gdp"),
+    ("CHF", "current_account_gdp", "current-account-to-gdp"),
+    ("CNY", "current_account_gdp", "current-account-to-gdp"),
+
+    # ── Risque souverain ──────────────────────────────────────────────────────
+    # government-budget vérifié : USD=-5.90% GDP ✅
+    ("USD", "govt_budget",        "government-budget"),
+    ("EUR", "govt_budget",        "government-budget"),
+    ("GBP", "govt_budget",        "government-budget"),
+    ("JPY", "govt_budget",        "government-budget"),
+    ("AUD", "govt_budget",        "government-budget"),
+    ("CAD", "govt_budget",        "government-budget"),
+    ("CHF", "govt_budget",        "government-budget"),
+    ("CNY", "govt_budget",        "government-budget"),
+
+    # government-debt-to-gdp vérifié : USD=123.30% ✅
+    ("USD", "govt_debt_gdp",      "government-debt-to-gdp"),
+    ("EUR", "govt_debt_gdp",      "government-debt-to-gdp"),
+    ("GBP", "govt_debt_gdp",      "government-debt-to-gdp"),
+    ("JPY", "govt_debt_gdp",      "government-debt-to-gdp"),
+    ("AUD", "govt_debt_gdp",      "government-debt-to-gdp"),
+    ("CAD", "govt_debt_gdp",      "government-debt-to-gdp"),
+    ("CHF", "govt_debt_gdp",      "government-debt-to-gdp"),
+    ("CNY", "govt_debt_gdp",      "government-debt-to-gdp"),
+
+    # ── Taux overnight US (SOFR) ──────────────────────────────────────────────
+    # sofr vérifié ✅ — USD uniquement
+    ("USD", "sofr",               "sofr"),
+
+    # ── Termes de l'échange ───────────────────────────────────────────────────
+    # Vérifié : AUD=117pts, CAD=105.40pts ✅
+    ("AUD", "terms_of_trade",     "terms-of-trade"),
+    ("CAD", "terms_of_trade",     "terms-of-trade"),
 ]
 
 # ─────────────────────────────────────────────────────────────────────────────
